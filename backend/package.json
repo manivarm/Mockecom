@@ -1,0 +1,37 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "Ecom cart backend",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/your-username/ecom-cart-backend.git"
+  },
+  "keywords": [
+    "ecommerce",
+    "cart",
+    "backend",
+    "express",
+    "nodejs",
+    "api"
+  ],
+  "author": "Manivarma",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/your-username/ecom-cart-backend/issues"
+  },
+  "homepage": "https://github.com/your-username/ecom-cart-backend#readme",
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "sqlite3": "^5.1.7",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
